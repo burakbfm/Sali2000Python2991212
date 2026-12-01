@@ -1,21 +1,146 @@
-# Python sanal ortamları
+# ==========================================
+# PYTHON VIRTUAL ENVIRONMENTS
+# ==========================================
+
 .venv/
-.venv311/
+.venv*/
 venv/
+venv*/
 env/
+.env/
+virtualenv/
+ENV/
+env.bak/
+venv.bak/
+pyvenv.cfg
+site-packages/
 
-# VS Code ayarları
-.vscode/
+# ==========================================
+# PYTHON CACHE AND COMPILED FILES
+# ==========================================
 
-# Python önbellek dosyaları
 __pycache__/
-*.pyc
-*.pyo
+*.py[cod]
+*$py.class
+*.pyd
+*.so
 
-# Ortam değişkenleri
+# ==========================================
+# VS CODE AND IDE SETTINGS
+# ==========================================
+
+.vscode/
+.idea/
+.vs/
+*.code-workspace
+.history/
+.spyderproject
+.spyproject
+.ropeproject
+
+# ==========================================
+# CODE RUNNER TEMPORARY FILES
+# ==========================================
+
+tempCodeRunnerFile.py
+tempCodeRunnerFile.*
+*.tmp
+*.temp
+*.bak
+*.swp
+*.swo
+*~
+
+# ==========================================
+# PYTHON BUILD AND PACKAGING
+# ==========================================
+
+build/
+dist/
+develop-eggs/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+wheels/
+*.egg-info/
+*.egg
+.installed.cfg
+MANIFEST
+pip-wheel-metadata/
+
+# ==========================================
+# PYTHON TEST AND ANALYSIS CACHE
+# ==========================================
+
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.pytype/
+.pyre/
+.tox/
+.nox/
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+.hypothesis/
+
+# ==========================================
+# JUPYTER NOTEBOOKS
+# ==========================================
+
+.ipynb_checkpoints/
+
+# ==========================================
+# ENVIRONMENT VARIABLES AND SECRETS
+# ==========================================
+
 .env
 .env.*
+!.env.example
+!.env.template
+secrets.json
+credentials.json
+*.pem
+*.key
 
-# Sistem dosyaları
-.DS_Store
+# ==========================================
+# LOGS
+# ==========================================
+
+*.log
+logs/
+pip-log.txt
+pip-delete-this-directory.txt
+
+# ==========================================
+# WINDOWS SYSTEM FILES
+# ==========================================
+
 Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# ==========================================
+# MACOS SYSTEM FILES
+# ==========================================
+
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100/
+.Trashes/
+
+# ==========================================
+# LINUX SYSTEM FILES
+# ==========================================
+
+.directory
+.Trash-*
