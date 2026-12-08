@@ -4,7 +4,7 @@ oyuncu = play.new_circle(color="blue",x= -250 ,y=0,radius=25)
 
 hazine = play.new_box(color="green",x=250 ,y=0 ,width=50,height=50)
 
-mesaj = play.new_text(words="Puan: 0",x=0 ,y=200 , font_size=30,)
+mesaj = play.new_text(words="Puan: 0",x=0 ,y=200 , font_size=30)
 
 puan = 0
 oyun_devam = True
@@ -50,4 +50,4 @@ def hareket(tus):
 
 play.start_program()
 
-# ⭐ Bonus: Hazine toplandığında ekranda kaç hazine kaldığını göster. Hedef 3 olsun.
+# İstenen: Hazine her toplandığında farklı bir konuma geçsin. Önceki hareket ve puan sistemleri çalışmaya devam etsin.
